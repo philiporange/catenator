@@ -271,7 +271,7 @@ The discovery snapshot and ignore rules are the same as normal Catenator.
 
 Use `--full-source` to send every eligible file's full contents instead.
 It enables scoring automatically, so `--jev` is optional alongside it. The selected
-ranking input is sent to the configured TypeSafe endpoint; final rendering
+ranking input is sent to the configured decision gateway endpoint; final rendering
 always uses the original source, regardless of the ranking input.
 
 Scores use three ordered levels: 0 means ignore, 1 means summarize, and 2
